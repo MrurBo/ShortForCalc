@@ -1,0 +1,6 @@
+name: ShortForCalc
+version: '1.0-SNAPSHOT'
+main: me.mrurbo.shortforcalc.Shortforcalc
+api-version: '1.21.4'
+authors: [ MrurBo ]
+commands:
